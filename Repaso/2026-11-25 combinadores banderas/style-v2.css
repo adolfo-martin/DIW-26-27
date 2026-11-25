@@ -1,0 +1,79 @@
+:root {
+    --width-flag: calc(1541px / 4);
+    --height-flag: calc(4882px / 19)
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100dvh;
+}
+
+table,
+tr,
+th,
+td {
+    border: solid;
+    border-collapse: collapse;
+
+    .bandera {
+        display: inline-block;
+        width: var(--width-flag);
+        height: var(--height-flag);
+        background-image: url(./sprite-flags.png);
+        background-size: 1541px 4882px;
+    }
+
+    th, span {
+        font-size: 2rem;
+        font-weight: bold;
+        text-align: center;
+        text-transform: uppercase;
+        padding: 1rem;
+    }
+
+    .bandera-espana {
+        background-position-x: calc(var(--width-flag) * -1);
+        background-position-y: calc(var(--height-flag) * -6);
+    }
+
+    .bandera-suecia {
+        background-position-x: calc(var(--width-flag) * -2);
+        background-position-y: calc(var(--height-flag) * -15);
+    }
+
+    .bandera-colombia {
+        background-position-x: calc(var(--width-flag) * -0);
+        background-position-y: calc(var(--height-flag) * -6);
+    }
+
+    .bandera-argentina {
+        background-position-x: calc(var(--width-flag) * -3);
+        background-position-y: calc(var(--height-flag) * -17);
+    }
+
+    .bandera-jamaica {
+        background-position-x: calc(var(--width-flag) * -0);
+        background-position-y: calc(var(--height-flag) * -10);
+    }
+}
+
+input[type=checkbox] {
+    display: none;
+}
+
+input[type=checkbox] + span {
+    /* display: none; */
+    color: white;
+    transition-duration: 2s;
+    /* transition-property: color; */
+}
+
+input[type=checkbox]:checked + span {
+    /* display: block; */
+    color: black;
+}

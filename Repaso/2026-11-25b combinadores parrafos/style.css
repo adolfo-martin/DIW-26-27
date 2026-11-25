@@ -1,0 +1,14 @@
+input[type=radio] {
+    display: none;
+}
+
+
+input[type=radio] + .parrafo {
+    color: white;
+    transition-duration: 2s;
+    transition-property: color;
+}
+
+input[type=radio]:checked + .parrafo {
+    color: blue;
+}
