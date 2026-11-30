@@ -1,0 +1,79 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+}
+
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100dvh;
+    display: grid;
+    place-content: center;
+    gap: 2rem;
+}
+
+.partido {
+    position: relative;
+    --tamano-logo: 128px;
+    width: 25rem;
+    height: calc(var(--tamano-logo) + 2rem);
+    display: grid;
+    place-content: center;
+
+    &::before, &::after {
+        position: absolute;
+    }
+
+    &::before {
+        content: "";
+        width: var(--tamano-logo);
+        aspect-ratio: 1;
+        background-size: cover;
+        rotate: -25deg;
+    }
+
+    &.partido-pp {
+        border-top: solid 5px blue;
+        border-bottom: solid 5px blue;
+        background-color: #c6f8fd;
+
+        &::before {
+            background-image: url(logo-pp.webp);
+        }
+    }
+
+    &.partido-psoe {
+        border-top: solid 5px red;
+        border-bottom: solid 5px red;
+        background-color: #f8c5c5;
+
+        &::before {
+            background-image: url(logo-psoe.jpg);
+        }
+    }
+
+    &::after {
+        content: attr(data-nombre-corto);
+        font-size: 2rem;
+        font-weight: bold;
+        text-transform: uppercase;
+        
+        width: fit-content;
+        height: fit-content;
+        top: 0;
+        bottom: 0;
+        margin: auto;
+        right: 5%;
+
+        /* height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        right: 5%; */
+    }
+
+}
