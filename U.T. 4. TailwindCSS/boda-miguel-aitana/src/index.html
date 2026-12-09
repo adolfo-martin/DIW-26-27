@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boda de Miguel y Aitana</title>
+  <meta name="description" content="Invitación a la boda de Miguel y Aitana. 25 de diciembre de 2026 a las 12:30 en la Iglesia de San Mateo de Lorca.">
+  <link rel="stylesheet" href="./output.css">
+</head>
+<body class="min-h-screen bg-pastel-50 text-pastel-800 font-display antialiased">
+  <!-- Franja decorativa -->
+  <div class="h-2 w-full bg-gradient-to-r from-pastel-200 via-pastel-500 to-pastel-200"></div>
+
+  <!-- Navegación -->
+  <nav class="sticky top-0 z-20 border-b border-pastel-200/70 bg-pastel-50/90 backdrop-blur">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+      <a href="#inicio" class="text-lg font-semibold tracking-wide text-pastel-800">M <span class="text-pastel-500">&amp;</span> A</a>
+      <div class="hidden gap-6 text-sm tracking-wide text-pastel-700 sm:flex">
+        <a class="hover:text-pastel-900 transition" href="#nosotros">Nosotros</a>
+        <a class="hover:text-pastel-900 transition" href="#detalles">Detalles</a>
+        <a class="hover:text-pastel-900 transition" href="#programa">Programa</a>
+        <a class="hover:text-pastel-900 transition" href="#como-llegar">Cómo llegar</a>
+        <a class="hover:text-pastel-900 transition" href="#regalo">Regalo</a>
+      </div>
+      <a href="#como-llegar" class="rounded-full bg-pastel-600 px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-pastel-700">Cómo llegar</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="inicio" class="relative overflow-hidden">
+    <div class="absolute -top-24 -left-24 h-72 w-72 rounded-full bg-pastel-200/60 blur-3xl" aria-hidden="true"></div>
+    <div class="absolute top-20 -right-20 h-80 w-80 rounded-full bg-pastel-300/50 blur-3xl" aria-hidden="true"></div>
+    <div class="absolute bottom-0 left-1/3 h-56 w-56 rounded-full bg-pastel-100 blur-2xl" aria-hidden="true"></div>
+
+    <div class="relative mx-auto flex max-w-5xl flex-col items-center px-6 py-20 text-center sm:py-28">
+      <p class="mb-5 inline-flex items-center gap-2 rounded-full border border-pastel-200 bg-white/70 px-5 py-2 text-xs font-semibold tracking-[0.3em] uppercase text-pastel-700 shadow-sm">
+        <span class="h-1.5 w-1.5 rounded-full bg-pastel-500"></span>
+        Nuestra boda
+        <span class="h-1.5 w-1.5 rounded-full bg-pastel-500"></span>
+      </p>
+
+      <h1 class="mt-2 text-5xl font-bold leading-tight text-pastel-900 sm:text-7xl">
+        Miguel
+        <span class="block text-pastel-500 sm:inline">&amp;</span>
+        Aitana
+      </h1>
+
+      <p class="mt-8 max-w-2xl text-lg leading-relaxed text-pastel-700 sm:text-xl">
+        Hay momentos en la vida que son especiales por sí solos, pero compartirlos con las personas que queremos los convierte en inolvidables. ¡Nos casamos y queremos celebrarlo contigo!
+      </p>
+
+      <div class="mt-10 flex flex-wrap items-center justify-center gap-4">
+        <div class="rounded-2xl border border-pastel-200 bg-white/80 px-6 py-4 shadow-sm">
+          <p class="text-xs uppercase tracking-[0.2em] text-pastel-600">Fecha</p>
+          <p class="mt-1 text-lg font-semibold text-pastel-800">25 de diciembre de 2026</p>
+        </div>
+        <div class="rounded-2xl border border-pastel-200 bg-white/80 px-6 py-4 shadow-sm">
+          <p class="text-xs uppercase tracking-[0.2em] text-pastel-600">Hora</p>
+          <p class="mt-1 text-lg font-semibold text-pastel-800">12:30 h</p>
+        </div>
+        <div class="rounded-2xl border border-pastel-200 bg-white/80 px-6 py-4 shadow-sm">
+          <p class="text-xs uppercase tracking-[0.2em] text-pastel-600">Lugar</p>
+          <p class="mt-1 text-lg font-semibold text-pastel-800">Iglesia de San Mateo, Lorca</p>
+        </div>
+      </div>
+
+      <!-- Cuenta atrás -->
+      <div class="mt-14 w-full max-w-3xl rounded-3xl border border-pastel-200 bg-white/70 p-8 shadow-sm backdrop-blur">
+        <p class="mb-6 text-sm font-semibold uppercase tracking-[0.25em] text-pastel-600">Cuenta atrás para el gran día</p>
+        <div id="countdown" class="grid grid-cols-2 gap-4 sm:grid-cols-4">
+          <div class="rounded-2xl bg-pastel-100 p-4">
+            <p id="days" class="text-4xl font-bold text-pastel-800">—</p>
+            <p class="mt-1 text-sm text-pastel-600">Días</p>
+          </div>
+          <div class="rounded-2xl bg-pastel-100 p-4">
+            <p id="hours" class="text-4xl font-bold text-pastel-800">—</p>
+            <p class="mt-1 text-sm text-pastel-600">Horas</p>
+          </div>
+          <div class="rounded-2xl bg-pastel-100 p-4">
+            <p id="minutes" class="text-4xl font-bold text-pastel-800">—</p>
+            <p class="mt-1 text-sm text-pastel-600">Minutos</p>
+          </div>
+          <div class="rounded-2xl bg-pastel-100 p-4">
+            <p id="seconds" class="text-4xl font-bold text-pastel-800">—</p>
+            <p class="mt-1 text-sm text-pastel-600">Segundos</p>
+          </div>
+        </div>
+        <p id="countdown-note" class="mt-5 text-sm text-pastel-600">25 de diciembre de 2026 · 12:30 h</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Nosotros -->
+  <section id="nosotros" class="py-20">
+    <div class="mx-auto max-w-5xl px-6">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="text-sm font-semibold uppercase tracking-[0.25em] text-pastel-500">Los novios</p>
+        <h2 class="mt-3 text-4xl font-bold text-pastel-900">Nosotros</h2>
+        <p class="mt-4 text-lg text-pastel-700">Dos historias que se unen para empezar una nueva juntos. ¡Nos hace mucha ilusión compartir este día con vosotros!</p>
+      </div>
+
+      <div class="mt-12 grid gap-8 md:grid-cols-2">
+        <article class="group overflow-hidden rounded-3xl border border-pastel-200 bg-white shadow-sm">
+          <div class="aspect-[4/5] overflow-hidden bg-pastel-100">
+            <img src="./miguel.jpeg" alt="Foto de Miguel" class="h-full w-full object-cover object-center transition duration-500 group-hover:scale-[1.02]" loading="lazy">
+          </div>
+          <div class="p-6 text-center">
+            <p class="text-xs font-semibold uppercase tracking-[0.25em] text-pastel-500">El novio</p>
+            <h3 class="mt-2 text-3xl font-bold text-pastel-900">Miguel</h3>
+            <p class="mt-2 text-pastel-700">Ilusionado por dar el "sí, quiero" y celebrar este momento tan especial.</p>
+          </div>
+        </article>
+
+        <article class="group overflow-hidden rounded-3xl border border-pastel-200 bg-white shadow-sm">
+          <div class="aspect-[4/5] overflow-hidden bg-pastel-100">
+            <img src="./aitana.avif" alt="Foto de Aitana" class="h-full w-full object-cover object-center transition duration-500 group-hover:scale-[1.02]" loading="lazy">
+          </div>
+          <div class="p-6 text-center">
+            <p class="text-xs font-semibold uppercase tracking-[0.25em] text-pastel-500">La novia</p>
+            <h3 class="mt-2 text-3xl font-bold text-pastel-900">Aitana</h3>
+            <p class="mt-2 text-pastel-700">Feliz de compartir este gran día rodeada de las personas que más quiere.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="mx-auto mt-10 max-w-3xl rounded-3xl border border-pastel-200 bg-pastel-100/60 p-8 text-center">
+        <p class="text-xl leading-relaxed text-pastel-700 italic">"El mejor lugar del mundo es al lado de quien quieres."</p>
+        <p class="mt-4 font-semibold text-pastel-600">Miguel &amp; Aitana</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detalles -->
+  <section id="detalles" class="py-20">
+    <div class="mx-auto max-w-5xl px-6">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="text-sm font-semibold uppercase tracking-[0.25em] text-pastel-500">La celebración</p>
+        <h2 class="mt-3 text-4xl font-bold text-pastel-900">Detalles del día</h2>
+        <p class="mt-4 text-lg text-pastel-700">Todo lo que necesitas saber para acompañarnos en este día tan especial.</p>
+      </div>
+
+      <div class="mt-12 grid gap-6 md:grid-cols-3">
+        <article class="rounded-3xl border border-pastel-200 bg-white p-8 shadow-sm">
+          <div class="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-pastel-100 text-pastel-600">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10m-12 8h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-pastel-900">Cuándo</h3>
+          <p class="mt-3 text-pastel-700 leading-relaxed">Viernes, <strong class="text-pastel-800">25 de diciembre de 2026</strong>.</p>
+          <p class="mt-2 text-pastel-700">La ceremonia comenzará a las <strong class="text-pastel-800">12:30 h</strong>.</p>
+        </article>
+
+        <article class="rounded-3xl border border-pastel-200 bg-white p-8 shadow-sm">
+          <div class="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-pastel-100 text-pastel-600">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 11a3 3 0 100-6 3 3 0 000 6z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.5-7.5 10.5-7.5 10.5S4.5 18 4.5 10.5a7.5 7.5 0 1115 0z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-pastel-900">Dónde</h3>
+          <p class="mt-3 text-pastel-700 leading-relaxed"><strong class="text-pastel-800">Iglesia de San Mateo</strong></p>
+          <p class="mt-2 text-pastel-700">Plaza de San Mateo, Lorca (Murcia).</p>
+          <a href="#como-llegar" class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-pastel-600 hover:text-pastel-800 transition">
+            Ver cómo llegar
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </article>
+
+        <article class="rounded-3xl border border-pastel-200 bg-white p-8 shadow-sm">
+          <div class="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-pastel-100 text-pastel-600">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-pastel-900">Con mucho cariño</h3>
+          <p class="mt-3 text-pastel-700 leading-relaxed">Tu presencia es lo más importante para nosotros. Estamos deseando compartir este día contigo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programa -->
+  <section id="programa" class="bg-pastel-100/60 py-20">
+    <div class="mx-auto max-w-5xl px-6">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="text-sm font-semibold uppercase tracking-[0.25em] text-pastel-500">Programa</p>
+        <h2 class="mt-3 text-4xl font-bold text-pastel-900">Así será el día</h2>
+        <p class="mt-4 text-lg text-pastel-700">Un pequeño resumen para que no te pierdas nada.</p>
+      </div>
+
+      <div class="mx-auto mt-12 max-w-3xl space-y-6">
+        <div class="flex gap-5 rounded-3xl border border-pastel-200 bg-white p-6 shadow-sm">
+          <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-pastel-600 text-white font-semibold">12:00</div>
+          <div>
+            <h3 class="text-lg font-semibold text-pastel-900">Recepción de invitados</h3>
+            <p class="mt-1 text-pastel-700">Os esperamos en la Iglesia de San Mateo para recibirnos con calma antes de la ceremonia.</p>
+          </div>
+        </div>
+        <div class="flex gap-5 rounded-3xl border border-pastel-200 bg-white p-6 shadow-sm">
+          <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-pastel-600 text-white font-semibold">12:30</div>
+          <div>
+            <h3 class="text-lg font-semibold text-pastel-900">Ceremonia</h3>
+            <p class="mt-1 text-pastel-700">Comienza la ceremonia en la Iglesia de San Mateo de Lorca. ¡El momento más esperado!</p>
+          </div>
+        </div>
+        <div class="flex gap-5 rounded-3xl border border-pastel-200 bg-white p-6 shadow-sm">
+          <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-pastel-500 text-white font-semibold">14:00</div>
+          <div>
+            <h3 class="text-lg font-semibold text-pastel-900">Celebración juntos</h3>
+            <p class="mt-1 text-pastel-700">Después de la ceremonia, seguiremos celebrando este día tan especial con todos vosotros.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo llegar -->
+  <section id="como-llegar" class="py-20">
+    <div class="mx-auto max-w-5xl px-6">
+      <div class="grid items-start gap-10 lg:grid-cols-2">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-[0.25em] text-pastel-500">Ubicación</p>
+          <h2 class="mt-3 text-4xl font-bold text-pastel-900">Cómo llegar</h2>
+          <p class="mt-4 text-lg leading-relaxed text-pastel-700">
+            La ceremonia tendrá lugar en la <strong class="text-pastel-800">Iglesia de San Mateo</strong>, en el corazón del casco histórico de Lorca (Murcia).
+          </p>
+
+          <div class="mt-8 space-y-5">
+            <div class="flex gap-4 rounded-2xl border border-pastel-200 bg-white p-5 shadow-sm">
+              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-pastel-100 text-pastel-600">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                </svg>
+              </div>
+              <div>
+                <p class="font-semibold text-pastel-900">Dirección</p>
+                <p class="mt-1 text-pastel-700">Plaza de San Mateo, s/n, 30800 Lorca, Murcia</p>
+              </div>
+            </div>
+
+            <div class="flex gap-4 rounded-2xl border border-pastel-200 bg-white p-5 shadow-sm">
+              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-pastel-100 text-pastel-600">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+                </svg>
+              </div>
+              <div>
+                <p class="font-semibold text-pastel-900">En coche</p>
+                <p class="mt-1 text-pastel-700">Desde el centro de Lorca, sigue las indicaciones hacia el casco histórico / Plaza de San Mateo. Hay aparcamientos públicos en los alrededores del centro.</p>
+              </div>
+            </div>
+
+            <div class="flex gap-4 rounded-2xl border border-pastel-200 bg-white p-5 shadow-sm">
+              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-pastel-100 text-pastel-600">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div>
+                <p class="font-semibold text-pastel-900">Recomendación</p>
+                <p class="mt-1 text-pastel-700">Te recomendamos llegar con un poco de antelación para aparcar con tranquilidad y disfrutar del ambiente antes de la ceremonia.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="https://www.google.com/maps/search/?api=1&query=Iglesia+de+San+Mateo+Lorca+Murcia" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-pastel-600 px-6 py-3 font-medium text-white shadow-sm transition hover:bg-pastel-700">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 6.75V15m6-6v8.25m.503 3.498l4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 00-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0z" />
+              </svg>
+              Abrir en Google Maps
+            </a>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Iglesia+de+San+Mateo+Lorca+Murcia" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full border border-pastel-300 bg-white px-6 py-3 font-medium text-pastel-700 shadow-sm transition hover:bg-pastel-100">
+              Cómo llegar desde mi ubicación
+            </a>
+          </div>
+        </div>
+
+        <div class="overflow-hidden rounded-3xl border border-pastel-200 bg-white shadow-sm">
+          <div class="aspect-[4/3] w-full bg-pastel-100">
+            <iframe
+              title="Mapa de la Iglesia de San Mateo en Lorca"
+              class="h-full w-full"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Iglesia+de+San+Mateo+Lorca+Murcia&output=embed">
+            </iframe>
+          </div>
+          <div class="border-t border-pastel-200 bg-pastel-50 p-5">
+            <p class="font-semibold text-pastel-900">Iglesia de San Mateo</p>
+            <p class="mt-1 text-sm text-pastel-700">Plaza de San Mateo, Lorca, Murcia</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Regalo -->
+  <section id="regalo" class="bg-pastel-100/60 py-20">
+    <div class="mx-auto max-w-5xl px-6">
+      <div class="mx-auto max-w-3xl rounded-3xl border border-pastel-200 bg-white p-8 text-center shadow-sm sm:p-12">
+        <div class="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-pastel-100 text-pastel-600">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.25v8.25a1.5 1.5 0 01-1.5 1.5H5.25a1.5 1.5 0 01-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 109.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1114.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z" />
+          </svg>
+        </div>
+        <p class="text-sm font-semibold uppercase tracking-[0.25em] text-pastel-500">Un detalle</p>
+        <h2 class="mt-3 text-4xl font-bold text-pastel-900">Regalo</h2>
+        <p class="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-pastel-700">
+          Lo más importante para nosotros es contar con vuestra presencia en este día tan especial. Si aun así deseáis hacernos un regalo, podéis hacerlo mediante ingreso en la siguiente cuenta:
+        </p>
+
+        <div class="mx-auto mt-8 max-w-xl rounded-2xl border border-pastel-200 bg-pastel-50 p-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-pastel-600">Número de cuenta (IBAN)</p>
+          <p id="iban" class="mt-3 break-all font-mono text-lg font-semibold tracking-wide text-pastel-800 sm:text-2xl">ES24 9000 9000 9000 9000 9000</p>
+          <button id="copy-iban" type="button" class="mt-5 inline-flex items-center gap-2 rounded-full bg-pastel-600 px-5 py-2.5 text-sm font-medium text-white transition hover:bg-pastel-700">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 00-3.375-3.375h-1.5a1.125 1.125 0 01-1.125-1.125v-1.5a3.375 3.375 0 00-3.375-3.375H9.75" />
+            </svg>
+            <span id="copy-iban-text">Copiar número de cuenta</span>
+          </button>
+          <p id="copy-feedback" class="mt-3 h-5 text-sm text-pastel-600" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cierre -->
+  <section class="py-20">
+    <div class="mx-auto max-w-3xl px-6 text-center">
+      <div class="mx-auto mb-6 flex items-center justify-center gap-4 text-pastel-300" aria-hidden="true">
+        <span class="h-px w-16 bg-pastel-300"></span>
+        <span class="text-2xl text-pastel-400">♥</span>
+        <span class="h-px w-16 bg-pastel-300"></span>
+      </div>
+      <h2 class="text-4xl font-bold text-pastel-900">¡Te esperamos!</h2>
+      <p class="mt-5 text-lg leading-relaxed text-pastel-700">
+        Será un día inolvidable y nos hará mucha ilusión vivirlo a tu lado.
+      </p>
+      <p class="mt-8 text-3xl font-semibold text-pastel-500">Miguel &amp; Aitana</p>
+      <p class="mt-3 text-sm tracking-[0.2em] uppercase text-pastel-600">25 · 12 · 2026 · Lorca</p>
+    </div>
+  </section>
+
+  <footer class="border-t border-pastel-200 bg-white py-8">
+    <div class="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 px-6 text-sm text-pastel-600 sm:flex-row">
+      <p>Boda de Miguel y Aitana</p>
+      <p>Iglesia de San Mateo · Lorca · 25 de diciembre de 2026 · 12:30 h</p>
+    </div>
+  </footer>
+
+  <script>
+    // Cuenta atrás
+    (function () {
+      const target = new Date('2026-12-25T12:30:00+01:00').getTime();
+      const daysEl = document.getElementById('days');
+      const hoursEl = document.getElementById('hours');
+      const minutesEl = document.getElementById('minutes');
+      const secondsEl = document.getElementById('seconds');
+      const noteEl = document.getElementById('countdown-note');
+
+      function pad(n) { return String(n).padStart(2, '0'); }
+
+      function update() {
+        const now = Date.now();
+        let diff = target - now;
+
+        if (diff <= 0) {
+          daysEl.textContent = '0';
+          hoursEl.textContent = '00';
+          minutesEl.textContent = '00';
+          secondsEl.textContent = '00';
+          noteEl.textContent = '¡Hoy es el gran día! ¡Os esperamos en San Mateo!';
+          return;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        diff %= 1000 * 60 * 60 * 24;
+        const hours = Math.floor(diff / (1000 * 60 * 60));
+        diff %= 1000 * 60 * 60;
+        const minutes = Math.floor(diff / (1000 * 60));
+        const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+        daysEl.textContent = String(days);
+        hoursEl.textContent = pad(hours);
+        minutesEl.textContent = pad(minutes);
+        secondsEl.textContent = pad(seconds);
+      }
+
+      update();
+      setInterval(update, 1000);
+    })();
+
+    // Copiar IBAN
+    (function () {
+      const btn = document.getElementById('copy-iban');
+      const text = document.getElementById('copy-iban-text');
+      const feedback = document.getElementById('copy-feedback');
+      const iban = 'ES2490009000900090009000';
+
+      btn.addEventListener('click', async function () {
+        try {
+          await navigator.clipboard.writeText(iban);
+          feedback.textContent = 'Número de cuenta copiado.';
+          text.textContent = '¡Copiado!';
+          setTimeout(function () {
+            feedback.textContent = '';
+            text.textContent = 'Copiar número de cuenta';
+          }, 2500);
+        } catch (e) {
+          feedback.textContent = 'No se pudo copiar automáticamente. Selecciónalo manualmente.';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

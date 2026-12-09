@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pastel-50: #f4f8fc;
+  --color-pastel-100: #e8f1f9;
+  --color-pastel-200: #d2e4f3;
+  --color-pastel-300: #b7d3ea;
+  --color-pastel-400: #95bddc;
+  --color-pastel-500: #74a4ca;
+  --color-pastel-600: #5a89b0;
+  --color-pastel-700: #3f6a8f;
+  --color-pastel-800: #2d4d69;
+  --color-pastel-900: #1f364a;
+  --font-display: "Georgia", "Times New Roman", serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
