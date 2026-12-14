@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="h-dvh flex flex-col 
+        md:grid md:grid-rows-[auto_auto_1fr_auto] md:grid-cols-[auto_1fr]
+        lg:grid-rows-[auto_1fr_auto] lg:grid-cols-[auto_auto_1fr_auto]
+    ">
+    <header class="bg-black text-white
+        lg:col-start-2 lg:col-span-2 lg:row-start-1
+    ">Familia Informática y Comunicaciones</header>
+
+    <nav class="hidden 
+        md:block
+        lg:row-start-2 lg:col-start-2
+    ">
+        <ul class="bg-blue-800 flex 
+            md:p-2 md:gap-2 
+            lg:flex-col lg:h-full
+        ">
+            <li class="bg-yellow-200 basis-0 grow text-center">Lorem.</li>
+            <li class="bg-yellow-200 basis-0 grow text-center">Blanditiis.</li>
+            <li class="bg-yellow-200 basis-0 grow text-center">Doloremque?</li>
+            <li class="bg-yellow-200 basis-0 grow text-center">Delectus.</li>
+            <li class="bg-yellow-200 basis-0 grow text-center">Odio?</li>
+        </ul>
+    </nav>
+
+    <main class="grow flex flex-col md:grid md:grid-rows-[1fr_1fr_1fr_2fr] 
+            md:grid-cols-2 
+        ">
+        <article class="bg-lime-200 grow md:col-span-2">Lorem.</article>
+        <article class="bg-purple-200 grow md:col-span-2">Exercitationem.</article>
+        <article class="bg-sky-200 grow md:col-span-2">At.</article>
+        <article class="bg-indigo-200 grow">Quo.</article>
+        <article class="bg-slate-200 grow">Alias?</article>
+    </main>
+
+    <aside class="hidden bg-red-500 text-white 
+        md:block md:row-start-1 md:row-span-4 md:col-start-1
+        lg:row-start-1 lg:row-span-3
+    ">Estudia FP</aside>
+    <aside class="hidden bg-red-500 text-white 
+        lg:block lg:row-start-1 lg:row-span-3 lg:col-start-4
+    ">DAW es lo mejor</aside>
+
+    <footer class="bg-black text-white
+        lg:col-start-2 lg:row-start-3 lg:col-span-2
+    ">&copy; 2026 IES Ramón Arcas Meca</footer>
+</body>
+</html>
